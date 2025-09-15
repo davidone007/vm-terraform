@@ -1,0 +1,39 @@
+# Terraform
+.terraform/
+# Keep the lock file to pin provider versions
+# .terraform.lock.hcl
+
+# State files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files (may contain secrets)
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+
+# Plan files
+.tfplan
+tfplan
+*.plan
+
+# Local env and secrets
+.env
+.env.*
+# Contains credentials in this repo; remove if sanitized
+cloud-init.txt
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
