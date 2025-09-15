@@ -19,8 +19,6 @@ This project deploys a cost-effective virtual machine on Azure using Terraform.
 
 4. Set your Subscription ID in the AzureRM Provider
 
-    Option A: edit `main.tf` and set `subscription_id`:
-
     ```hcl
     provider "azurerm" {
        features {}
@@ -64,6 +62,15 @@ This project deploys a cost-effective virtual machine on Azure using Terraform.
    terraform output public_ip_address
    ```
 
+Screenshots:
+- Initialization and plan
+
+![Terraform init/plan](deploy.png)
+
+- Apply
+
+![Terraform apply](apply.png)
+
 ## Bash scripts
 
 You can automate with the included scripts:
@@ -93,6 +100,12 @@ You can automate with the included scripts:
 ```bash
 ssh azureuser@<PUBLIC_IP>
 ```
+
+Example SSH session:
+
+![SSH connection example 1](connectionVm.png)
+
+![SSH connection example 2](connectionVm1.png)
 
 ### PuTTY (Windows)
 
@@ -128,6 +141,12 @@ To remove all resources and avoid charges:
 ```bash
 terraform destroy
 ```
+
+Screenshots:
+
+![Terraform destroy plan](destroy.png)
+
+![Terraform destroy confirmation](destroy1.png)
 
 ## Project files
 
