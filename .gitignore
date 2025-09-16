@@ -30,8 +30,7 @@ tfplan
 # Local env and secrets
 .env
 .env.*
-# Contains credentials in this repo; remove if sanitized
-cloud-init.txt
+
 
 # OS / Editor
 .DS_Store

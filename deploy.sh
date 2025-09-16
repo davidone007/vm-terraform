@@ -54,16 +54,7 @@ fi
 echo ""
 echo "🎉 ¡Despliegue completado exitosamente!"
 echo ""
-echo "📋 Información de conexión:"
-echo "=========================="
-terraform output -json | jq -r '
-"Usuario: " + .vm_admin_username.value,
-"Contraseña: " + .vm_admin_password.value,
-"IP Pública: " + .public_ip_address.value,
-"Comando SSH: " + .ssh_connection_command.value,
-"Ubicación: " + .vm_location.value,
-"Tamaño VM: " + .vm_size.value
-'
+
 
 echo ""
 echo "🌐 Puedes acceder al servidor web en: http://$(terraform output -raw public_ip_address)"

@@ -4,24 +4,24 @@ output "resource_group_name" {
 }
 
 output "public_ip_address" {
-  value = azurerm_public_ip.vm_public_ip.ip_address
+  value = module.network.public_ip_address
 }
 
 output "ssh_connection_command" {
-  value = "ssh azureuser@${azurerm_public_ip.vm_public_ip.ip_address}"
+  value = "ssh ${module.compute.vm_admin_username}@${module.network.public_ip_address}"
 }
 
 output "vm_admin_username" {
-  value = "azureuser"
+  value = module.compute.vm_admin_username
 }
 
 output "vm_admin_password" {
-  value     = "TerraformVM123!"
+  value     = var.admin_password
   sensitive = true
 }
 
 output "vm_size" {
-  value = "Standard_B1s"
+  value = module.compute.vm_size
 }
 
 output "vm_location" {
