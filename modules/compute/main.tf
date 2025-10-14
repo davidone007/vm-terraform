@@ -6,7 +6,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   size                = var.vm_size
   admin_username      = var.admin_username
 
-  # Deshabilitar autenticación por contraseña (usar SSH keys es más seguro)
+  # deshabilitar autenticación por contraseña (usar SSH keys es más seguro)
   disable_password_authentication = false
   admin_password                  = var.admin_password
 
